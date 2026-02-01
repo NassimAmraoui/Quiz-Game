@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background: url(bg.jpg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: sans-serif;
+    
+}
+
+.container{
+    width: 100%;
+    max-width: 600px;
+    border-radius: 1rem;
+    box-shadow: 0px 0px 100px rgb(235, 1, 1);
+    overflow: hidden;
+    position: relative;
+  
+
+}
+
+.screen{
+    display: none;
+    text-align: center;
+    padding: 1.3rem;
+}
+
+
+.active{
+    display: block;
+}
+
+
+
+
+/* header start screen */
+.header-start{
+    font-weight: bold;
+    font-size: 3rem;
+    padding: 1rem;
+    background: -webkit-linear-gradient(#f7e604, #333);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.info-quiz{
+    background: -webkit-linear-gradient(white,rgb(0, 255, 55));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 20px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+
+
+/*css screen Quiz*/
+.question{
+    font-weight: bold;
+    font-size: 1.7rem;
+    padding: 1rem;
+    background: -webkit-linear-gradient(#000000, #07f10705);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.quiz-screen {
+    background:rgba(229, 230, 147, 0.959);
+}
+
+.info-questions{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem;
+    margin-bottom: 0.8rem;
+}
+
+/*--------------------------------------------------------------*/
+
+.containerAnswer{
+    width: 100%;
+    font-size: 1.1rem;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    text-align: left;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    transition: all 0.8s ease;
+}
+
+.containerAnswer:hover{
+    background-color: rgb(184, 182, 82);
+    color: white;
+    font-weight: bold;
+}
+
+.progress-bar{
+    width: 100%;
+    height: 10px;
+    border-radius: 8px;
+    background-color: rgba(170, 172, 94, 0.959);
+    
+}
+.progress{
+    height: 100%;
+    width: 5%;
+    border-radius: 8px;
+    background-color: #fa9b0b;
+    margin-top: 10px;
+}
+
+
+/*general css btn*/
+.btn-screen{
+    padding:10px;
+    border:none;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    width: 20rem;
+    font-weight:bold ;
+    color: #7a6801;
+    transition: all 0.3 ease;
+
+}
+.btn-screen:hover{
+    box-shadow: 0px 5px 30px rgb(60, 60, 240);
+    background-color: rgb(34, 33, 32);
+    color: white;
+    transition: all 1.3s ease;
+}
+.btn-screen:active{
+    box-shadow: 1px 5px 30px rgb(60, 60, 240);
+    background-color: rgb(235, 123, 12);
+    color: white;
+    transition: all 0.13s ease;
+}
+
+
+
+/*result Screen ---------------------------------------*/
+.info-tester{
+    font-size: 20px;
+    padding: 0.7rem;
+}
+
+.degree{
+    padding: 0.8rem;
+    color: #f7a204;
+}
+.result-info{
+    background-color: #f0c87f;
+    margin-bottom: 1rem;
+    border-radius: 1rem;
+    padding: 1.5rem;
+}
+
+
+
+
+
+@media (max-width:600px) {
+    .question{
+        font-size: 1rem;
+    }
+    .info-questions{
+        font-size: 0.8rem;
+        margin-bottom: 8px;
+    }
+
+    .info-tester{
+        font-size: 17px;
+        padding: 0.5rem;
+    }
+
+    .degree{
+        padding: 0.8rem;
+        color: #f7a204;
+    }
+    .result-info{
+        background-color: #f0c87f;
+        margin-bottom: 1rem;
+        border-radius: 1rem;
+        padding: 1.1rem;
+    }
+    
+}
+
+.correct{
+    background-color: lightgreen;
+}
+.incorrect{
+    background-color: lightcoral;
+}

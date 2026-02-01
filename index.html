@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Quiz Game</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="screen screen-start active">
+                <h1 class="header-start">Quiz Game !</h1>
+                <p class="info-quiz">
+                    Test your knowlegde of Algorithm with these fun question 
+                </p>
+                <button class="btn-screen" id="start-btn">Start Quiz</button>
+            </div>
+
+
+            <div class="screen quiz-screen  ">
+                <h2 class="question">
+                    question of quiz
+                </h2>
+                <div class="info-questions">
+                    <p>Question <span id="order-question">0</span> of <span id="total-question-quiz">5</span></p>
+                    <p> Score : <span id="counter-score">0</span></p>
+                </div>
+                <div class="answer-container" id="js-container">
+                    
+                </div>
+                <div class="progress-bar">
+                    <div class="progress">
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="screen restart-screen ">
+                <h1 class="header-start"> 
+                    Quiz Result
+                </h1>
+                <div class="result-info">
+                    <p class="info-tester">
+                        Your scored <span id="final-score">0</span> out of <span id="total-question-quiz">5</span>
+                    </p>
+                    <h1 class="degree">
+                        Good job !
+                    </h1>
+
+                </div>
+                <button class="btn-screen" id="restart-btn">Restart Quiz </button>
+            </div>
+
+        </div>
+        <h2 style="position: fixed;bottom: 20px;">devlop by Nassim</h2>
+        <script type="module" src="script.js"></script>
+    </body>
+</html>
+
+
