@@ -19,8 +19,8 @@ const resultScore =  document.getElementById("final-score");
 let score = 0;
 let indexQuestionCurrent = 0;
 let answerDisable = false;
-
-total_questions.textContent = Quizquestion.length;
+const size = Quizquestion.length;
+total_questions.textContent = size;
 
 score_counter.textContent = score;
 
@@ -35,8 +35,9 @@ restart_btn.addEventListener('click',restartQuiz);
 
 
 function startQuiz(){
+    indexQuestionCurrent =0;
     score = 0;
-    answerDisable = false;
+    score_counter.textContent = score;
     screen_start.classList.remove("active");
     screen_quiz.classList.add("active");
 
@@ -45,10 +46,11 @@ function startQuiz(){
 }
 
 function ShowAnswer(){
+    answerDisable = false;
     const currentQuestion = Quizquestion[indexQuestionCurrent];
     question.textContent = currentQuestion.Question;
     order_question.textContent = indexQuestionCurrent+1;
-    let prostagePrograss = (indexQuestionCurrent/Quizquestion.length)*100;
+    let prostagePrograss = (indexQuestionCurrent/size)*100;
     progress.style.width = prostagePrograss+"%";
 
     containerAnswer.innerHTML = "";
@@ -61,7 +63,7 @@ function ShowAnswer(){
 
         containerAnswer.appendChild(button);
 
-        button.addEventListener('click',checkAnswer)
+        button.addEventListener("click",checkAnswer);
     });
 
 
@@ -76,13 +78,13 @@ function checkAnswer(event){
             btn.classList.add("incorrect");
         }
     })
-    if(isCorrect){
+    if(isCorrect === true){
         score++;
         score_counter.textContent = score;
     }
     setTimeout(()=>{
         indexQuestionCurrent++;
-        if(indexQuestionCurrent < Quizquestion.length){
+        if(indexQuestionCurrent < size){
             ShowAnswer();
         }else{
             showResult();
@@ -97,10 +99,10 @@ function showResult(){
     screen_quiz.classList.remove("active");
     screen_restart.classList.add("active");
     const max = document.getElementById("max-question");
-    max.textContent = Quizquestion.length;
+    max.textContent = size;
     resultScore.textContent = score
 
-    let degre = (score/Quizquestion.length)*100;
+    let degre = (score/size)*100;
         if(degre === 100){
             finaldegre.textContent = "Perfect You're a genius";
         }else if(degre >= 80){
