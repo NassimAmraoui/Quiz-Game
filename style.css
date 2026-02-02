@@ -96,11 +96,13 @@ body{
     margin-bottom: 10px;
     transition: all 0.8s ease;
 }
+@media (hover:hover) {
+    .containerAnswer:hover{
+        background-color: rgb(184, 182, 82);
+        color: white;
+        font-weight: bold;
+    }   
 
-.containerAnswer:hover{
-    background-color: rgb(184, 182, 82);
-    color: white;
-    font-weight: bold;
 }
 
 .progress-bar{
@@ -192,6 +194,13 @@ body{
         border-radius: 1rem;
         padding: 1.1rem;
     }
+    .correct{
+        background-color: lightgreen;
+    }
+    .incorrect{
+        background-color: lightcoral;
+    }
+    
     
 }
 

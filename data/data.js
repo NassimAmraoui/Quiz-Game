@@ -43,7 +43,7 @@ export const Quizquestion = [
             {text:"C. Une base de données",current:false},
             {text:"D. Un langage de programmation",current:false}
         ]
-    }/*,
+    },
      {
         Question:"La lecture d’une variable signifie :",
         answers :[
@@ -259,7 +259,7 @@ export const Quizquestion = [
             {text:"C. = affecte une valeur, == compare deux valeurs ",current:true},
             {text:"D. Ils sont identiques",current:false}
         ]
-    }*/
+    }
    
 ];
 
