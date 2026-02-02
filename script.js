@@ -96,28 +96,26 @@ function checkAnswer(event){
 function showResult(){
     screen_quiz.classList.remove("active");
     screen_restart.classList.add("active");
-    total_questions.textContent = Quizquestion.length;
+    const max = document.getElementById("max-question");
+    max.textContent = Quizquestion.length;
     resultScore.textContent = score
 
     let degre = (score/Quizquestion.length)*100;
-    switch(degre){
-        case 100:
+        if(degre === 100){
             finaldegre.textContent = "Perfect You're a genius";
-            break;
-        case degre >= 80:
+        }else if(degre >= 80){
             finaldegre.textContent = "Great job! You know stuffi";
-            break;
-        case degre >= 60:
-            finaldegre.textContent = "Good effort! keep learning";
-            break;
-        case degre >= 40:
-            finaldegre.textContent = " Not bad ! try again to imporve!";
-            break;
-        default:
+        }else if(degre >= 60){
+             finaldegre.textContent = "Good effort! keep learning";
+        }
+        else if(degre >= 40){
+             finaldegre.textContent = " Not bad ! try again to imporve!";
+        }
+        else{ 
             finaldegre.textContent = "Keep studying You'll get better";
-            break;
+        }
 
-    }
+    
 }
 
 function restartQuiz(){

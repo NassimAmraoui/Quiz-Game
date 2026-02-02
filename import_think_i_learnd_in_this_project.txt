@@ -1,0 +1,13 @@
+to make hover just to pc or device have hover 
+
+used @media(hover:hover){
+	your block of css
+}
+
+
+
+"Array.from" transform collaction of object to array
+
+
+when use button you can use event  and use event.target to know any button you clicked
+ 
