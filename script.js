@@ -49,7 +49,7 @@ function ShowAnswer(){
     question.textContent = currentQuestion.Question;
     order_question.textContent = indexQuestionCurrent+1;
     let prostagePrograss = (indexQuestionCurrent/Quizquestion.length)*100;
-    progress.computedStyleMap.width = prostagePrograss+"%";
+    progress.style.width = prostagePrograss+"%";
 
     containerAnswer.innerHTML = "";
 
